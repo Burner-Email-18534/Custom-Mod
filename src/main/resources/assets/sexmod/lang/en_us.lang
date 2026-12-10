@@ -8,11 +8,11 @@ entity.luna.name=Luna
 entity.goblin.name=Goblin
 entity.galath.name=Galath
 entity.manglelie.name=Manglelie
-effect.horny_potion=horny potion
-potion.effect.horny_potion=Potion of horny
-splash_potion.effect.horny_potion=Splash Potion of horny
-lingering_potion.effect.horny_potion=Lingering Potion of horny
-tipped_arrow.effect.horny_potion=Arrow of horny
+effect.horny_potion=Aroused
+potion.effect.horny_potion=Potion of Sex
+splash_potion.effect.horny_potion=Splash Potion of Sex
+lingering_potion.effect.horny_potion=Lingering Potion of Sex
+tipped_arrow.effect.horny_potion=Arrow of Sex
 item.allies_lamp.name=Allies Lamp
 item.galath_coin.name=Galath coin
 
