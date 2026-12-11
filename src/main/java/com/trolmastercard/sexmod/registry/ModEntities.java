@@ -84,7 +84,7 @@ public class ModEntities {
       EntityRegistry.addSpawn(BeeEntity.class, 5, 1, 1, EnumCreatureType.CREATURE, new Biome[]{Biomes.FOREST, Biomes.FOREST_HILLS});
       EntityRegistry.addSpawn(PyrocynicalEntity.class, 3, 1, 1, EnumCreatureType.AMBIENT, new Biome[]{Biomes.HELL});
       EntityRegistry.addSpawn(ManglelieEntity.class, 5, 1, 1, EnumCreatureType.AMBIENT, new Biome[]{Biomes.HELL});
-      registerSpawnEntity("ashley", AshleyEntity.class, NpcType.ASHLEY.npcID, 3286592, 12655237);
+      registerSpawnEntity("ashley", AshleyEntity.class, NpcType.Ashley.npcID, 0xADD8E6, 0x90EE90);;
    }
 
    private static void registerEntity(String name, Class<? extends Entity> entityClass, int id) {
