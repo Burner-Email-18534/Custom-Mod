@@ -47,7 +47,8 @@ public enum NpcType {
    KOBOLD(KoboldEntity.class, 5648456, KoboldPlayerEntity.class, 62484851, true),
    GOBLIN(GoblinEntity.class, 4567275, GoblinPlayerEntity.class, 6584344, true),
    GALATH(GalathEntity.class, 314351, GalathPlayerEntity.class, 652535516),
-   MANGLELIE(ManglelieEntity.class, 618151);
+   MANGLELIE(ManglelieEntity.class, 618151),
+   ASHLEY(AshleyEntity.class, 1770001, AshleyPlayerEntity.class, 12388000)
 
    public final int npcID;
    public final int playerID;
