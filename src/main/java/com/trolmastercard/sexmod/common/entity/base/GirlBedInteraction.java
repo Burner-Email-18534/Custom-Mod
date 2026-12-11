@@ -44,7 +44,7 @@ public class GirlBedInteraction {
 
          if (found) {
             event.getPlayer()
-               .sendStatusMessage(new TextComponentString("this bed is currently used by a girl.. pls don't disturb okay? ... you are kinda mean rn"), true);
+               .sendStatusMessage(new TextComponentString("This bed is currently used by a girl. Don't sleep. Go fuck her!"), true);
             event.setCanceled(true);
          }
       }
